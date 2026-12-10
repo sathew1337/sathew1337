@@ -21,11 +21,10 @@
 <text x="560" y="104" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">status</tspan></text>
 <text x="560" y="126" font-size="15"><tspan fill="#9a93a8" x="560.0">------</tspan></text>
 <text x="560" y="148" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Open to</tspan><tspan fill="#ece9f2">: junior AppSec, DevSecOps, SOC</tspan></text>
-<text x="560" y="170" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Based</tspan><tspan fill="#ece9f2">: Wroclaw, PL, remote ok</tspan></text>
-<text x="560" y="192" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Latest</tspan><tspan fill="#ece9f2">: authzmap 0.4.1 on PyPI</tspan></text>
-<text x="560" y="214" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">New</tspan><tspan fill="#ece9f2">: ciflakes 0.1.0, npm + Marketplace</tspan></text>
-<text x="560" y="236" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Wrote</tspan><tspan fill="#ece9f2">: flaky CI time in 50 repos</tspan></text>
-<text x="560" y="258" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Disclosure</tspan><tspan fill="#ece9f2">: 1 reported, 1 in progress</tspan></text>
+<text x="560" y="170" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Latest</tspan><tspan fill="#ece9f2">: authzmap 0.4.1 on PyPI</tspan></text>
+<text x="560" y="192" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">New</tspan><tspan fill="#ece9f2">: ciflakes 0.1.0, npm + Marketplace</tspan></text>
+<text x="560" y="214" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Wrote</tspan><tspan fill="#ece9f2">: flaky CI time in 50 repos</tspan></text>
+<text x="560" y="236" font-size="15"><tspan fill="#b892f5" font-weight="700" x="560.0">Disclosure</tspan><tspan fill="#ece9f2">: 1 reported, 1 in progress</tspan></text>
 <rect x="36" y="272" width="26" height="16" fill="#9a93a8"/>
 <rect x="62" y="272" width="26" height="16" fill="#ff7b72"/>
 <rect x="88" y="272" width="26" height="16" fill="#57e389"/>

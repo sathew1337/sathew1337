@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.b4c4aa54.svg"><img alt="sathew: junior security engineer. AppSec, DevSecOps, SOC." src="assets/header-light.1cb54dac.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.a1ed6db6.svg"><img alt="sathew: junior security engineer. AppSec, DevSecOps, SOC." src="assets/header-light.a8850331.svg" width="100%"></picture>
 
 <p>
 <a href="https://github.com/sathew1337/authzmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/authzmap-dark.aeeaeeec.svg"><img alt="authzmap: every route in a Python web app with the authorization that guards it" src="assets/authzmap-light.4d43de45.svg" width="49%"></picture></a>
