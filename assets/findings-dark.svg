@@ -1,21 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="330" viewBox="0 0 480 330" xml:space="preserve" style="white-space:pre" role="img" aria-label="findings: security research log. One SSRF reported, one auth flow issue in disclosure, four clean audits." font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="311" viewBox="0 0 480 311" xml:space="preserve" style="white-space:pre" role="img" aria-label="findings: security research log. One SSRF reported, one auth flow issue in disclosure, four clean audits." font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
 <title>findings: security research log. One SSRF reported, one auth flow issue in disclosure, four clean audits.</title>
-<rect x="1" y="1" width="478" height="328" rx="10" fill="#11131a" stroke="#2a2f3d" stroke-width="2"/>
-<path d="M2 34V11a9 9 0 0 1 9-9h458a9 9 0 0 1 9 9v23z" fill="#1e222d"/>
-<path d="M1 34h478" stroke="#2a2f3d" stroke-width="2"/>
-<rect x="12" y="11" width="13" height="12" rx="2" fill="none" stroke="#367bf0" stroke-width="1.6"/>
-<path d="M15 15l2.5 2-2.5 2M19 19.5h3" stroke="#367bf0" stroke-width="1.4" fill="none"/>
-<text x="240.0" y="22.5" font-size="12.5" fill="#8a93a6" text-anchor="middle">sathew㉿void: ~/findings</text>
-<path d="M454 14l8 8M462 14l-8 8" stroke="#8a93a6" stroke-width="1.6"/>
-<rect x="430" y="14" width="8" height="8" fill="none" stroke="#8a93a6" stroke-width="1.6"/>
-<path d="M406 22h8" stroke="#8a93a6" stroke-width="1.6"/>
-<text x="22" y="68" font-size="21" fill="#e6e9ef" font-weight="700">findings</text>
-<text x="460" y="68" font-size="12.5" fill="#8a93a6" text-anchor="end">security research</text>
-<text x="22" y="94" font-size="13.5" fill="#8a93a6">Bug bounty and source review. Details stay</text>
-<text x="22" y="113" font-size="13.5" fill="#8a93a6">private until the owner ships a fix.</text>
-<rect x="20" y="128" width="440" height="150" rx="6" fill="#0c0e13" stroke="#2a2f3d"/>
-<text x="34" y="150" font-size="12.5"><tspan fill="#367bf0" x="34.0">┌──(</tspan><tspan fill="#5fa8ff" font-weight="700">sathew㉿void</tspan><tspan fill="#367bf0">)-[</tspan><tspan fill="#e6e9ef" font-weight="700">~/findings</tspan><tspan fill="#367bf0">]</tspan></text>
-<text x="34" y="169" font-size="12.5"><tspan fill="#367bf0" x="34.0">└─</tspan><tspan fill="#5fa8ff" font-weight="700">$ </tspan><tspan fill="#e6e9ef" x="65.0">cat index.log</tspan></text>
-<text x="34" y="192" font-size="12.5" fill="#e6e9ef"><tspan fill="#e6e9ef" font-weight="700" x="34.0">SA-2026-001</tspan><tspan fill="#8a93a6" x="134.8">SSRF, CWE-918</tspan><tspan fill="#3ddc84" font-weight="700" x="266.5">reported</tspan></text><text x="34" y="213" font-size="12.5" fill="#e6e9ef"><tspan fill="#e6e9ef" font-weight="700" x="34.0">SA-2026-002</tspan><tspan fill="#8a93a6" x="134.8">auth flow, x6</tspan><tspan fill="#f4bf4f" font-weight="700" x="266.5">in disclosure</tspan></text><text x="34" y="234" font-size="12.5" fill="#e6e9ef"><tspan fill="#e6e9ef" font-weight="700" x="34.0">4 audits</tspan><tspan fill="#8a93a6" x="134.8">source, black box</tspan><tspan fill="#8a93a6" font-weight="700" x="274.2">clean</tspan></text><text x="34" y="255" font-size="12.5" fill="#e6e9ef"><tspan fill="#8a93a6" x="34.0"># write-ups after the fix ships</tspan></text>
-<rect x="20" y="292" width="107.3" height="22" rx="4" fill="#1e222d" stroke="#2a2f3d"/><text x="73.6" y="307" font-size="12" fill="#8a93a6" text-anchor="middle">hack.cert.pl</text><rect x="135.28" y="292" width="40.3" height="22" rx="4" fill="#1e222d" stroke="#2a2f3d"/><text x="155.4" y="307" font-size="12" fill="#8a93a6" text-anchor="middle">CWE</text><rect x="183.6" y="292" width="181.7" height="22" rx="4" fill="#1e222d" stroke="#2a2f3d"/><text x="274.4" y="307" font-size="12" fill="#8a93a6" text-anchor="middle">coordinated disclosure</text>
+<rect x="1" y="1" width="478" height="309" rx="12" fill="#1c1a22" stroke="#3a3446" stroke-width="2"/>
+<path d="M2 36V13a11 11 0 0 1 11-11h454a11 11 0 0 1 11 11v23z" fill="#2b2734"/>
+<path d="M1 36h478" stroke="#3a3446" stroke-width="1.5"/>
+<path d="M20 19h10M25 14v10" stroke="#9a93a8" stroke-width="1.6"/>
+<text x="240.0" y="23.5" font-size="13" fill="#ece9f2" font-weight="700" text-anchor="middle">sathew@amnesia: ~/findings</text>
+<circle cx="458" cy="19" r="10" fill="#3a3446"/>
+<path d="M454.5 15.5l7 7M461.5 15.5l-7 7" stroke="#ece9f2" stroke-width="1.5"/>
+<path d="M418 14h10M418 19h10M418 24h10" stroke="#9a93a8" stroke-width="1.6"/>
+<circle cx="392" cy="18" r="4.5" fill="none" stroke="#9a93a8" stroke-width="1.6"/><path d="M395.2 21.2l3.5 3.5" stroke="#9a93a8" stroke-width="1.6"/>
+<text x="22" y="68" font-size="21" fill="#ece9f2" font-weight="700">findings</text>
+<text x="460" y="68" font-size="12.5" fill="#9a93a8" text-anchor="end">security research</text>
+<text x="22" y="94" font-size="13.5" fill="#9a93a8">Bug bounty and source review. Details stay</text>
+<text x="22" y="113" font-size="13.5" fill="#9a93a8">private until the owner ships a fix.</text>
+<rect x="20" y="128" width="440" height="131" rx="6" fill="#141218" stroke="#3a3446"/>
+<text x="34" y="150" font-size="12.5"><tspan fill="#b892f5" font-weight="700" x="34.0">sathew@amnesia</tspan><tspan fill="#ece9f2">:</tspan><tspan fill="#62a0ea" font-weight="700">~/findings</tspan><tspan fill="#ece9f2">$ </tspan><tspan fill="#ece9f2" x="243.2">cat index.log</tspan></text>
+<text x="34" y="173" font-size="12.5" fill="#ece9f2"><tspan fill="#ece9f2" font-weight="700" x="34.0">SA-2026-001</tspan><tspan fill="#9a93a8" x="134.8">SSRF, CWE-918</tspan><tspan fill="#57e389" font-weight="700" x="266.5">reported</tspan></text><text x="34" y="194" font-size="12.5" fill="#ece9f2"><tspan fill="#ece9f2" font-weight="700" x="34.0">SA-2026-002</tspan><tspan fill="#9a93a8" x="134.8">auth flow, x6</tspan><tspan fill="#f5c211" font-weight="700" x="266.5">in disclosure</tspan></text><text x="34" y="215" font-size="12.5" fill="#ece9f2"><tspan fill="#ece9f2" font-weight="700" x="34.0">4 audits</tspan><tspan fill="#9a93a8" x="134.8">source, black box</tspan><tspan fill="#9a93a8" font-weight="700" x="274.2">clean</tspan></text><text x="34" y="236" font-size="12.5" fill="#ece9f2"><tspan fill="#9a93a8" x="34.0"># write-ups after the fix ships</tspan></text>
+<rect x="20" y="273" width="107.3" height="22" rx="4" fill="#2b2734" stroke="#3a3446"/><text x="73.6" y="288" font-size="12" fill="#9a93a8" text-anchor="middle">hack.cert.pl</text><rect x="135.28" y="273" width="40.3" height="22" rx="4" fill="#2b2734" stroke="#3a3446"/><text x="155.4" y="288" font-size="12" fill="#9a93a8" text-anchor="middle">CWE</text><rect x="183.6" y="273" width="181.7" height="22" rx="4" fill="#2b2734" stroke="#3a3446"/><text x="274.4" y="288" font-size="12" fill="#9a93a8" text-anchor="middle">coordinated disclosure</text>
 </svg>
