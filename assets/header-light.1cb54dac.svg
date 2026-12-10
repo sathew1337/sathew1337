@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="462" viewBox="0 0 1000 462" xml:space="preserve" style="white-space:pre" role="img" aria-label="Terminal with neofetch: junior security engineer. AppSec, DevSecOps, SOC. Open source tools authzmap, ciflakes and holecheck." font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title>Terminal with neofetch: junior security engineer. AppSec, DevSecOps, SOC. Open source tools authzmap, ciflakes and holecheck.</title>
+<rect x="1" y="1" width="998" height="460" rx="12" fill="#ffffff" stroke="#d9d2e3" stroke-width="2"/>
+<path d="M2 36V13a11 11 0 0 1 11-11h974a11 11 0 0 1 11 11v23z" fill="#ebe7f0"/>
+<path d="M1 36h998" stroke="#d9d2e3" stroke-width="1.5"/>
+<path d="M20 19h10M25 14v10" stroke="#5e5670" stroke-width="1.6"/>
+<text x="500.0" y="23.5" font-size="13" fill="#241f31" font-weight="700" text-anchor="middle">sathew@amnesia: ~</text>
+<circle cx="978" cy="19" r="10" fill="#d9d2e3"/>
+<path d="M974.5 15.5l7 7M981.5 15.5l-7 7" stroke="#241f31" stroke-width="1.5"/>
+<path d="M938 14h10M938 19h10M938 24h10" stroke="#5e5670" stroke-width="1.6"/>
+<circle cx="912" cy="18" r="4.5" fill="none" stroke="#5e5670" stroke-width="1.6"/><path d="M915.2 21.2l3.5 3.5" stroke="#5e5670" stroke-width="1.6"/>
+<text x="36" y="66" font-size="15.5"><tspan fill="#56347c" font-weight="700" x="36.0">sathew@amnesia</tspan><tspan fill="#241f31">:</tspan><tspan fill="#1a5fb4" font-weight="700">~</tspan><tspan fill="#241f31">$ </tspan><tspan fill="#241f31" x="209.0">neofetch</tspan></text>
+<text x="36" y="104" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">sathew</tspan><tspan fill="#241f31">@</tspan><tspan fill="#56347c" font-weight="700">amnesia</tspan></text>
+<text x="36" y="126" font-size="15"><tspan fill="#5e5670" x="36.0">-----------</tspan></text>
+<text x="36" y="148" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Role</tspan><tspan fill="#241f31">: junior security engineer</tspan></text>
+<text x="36" y="170" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Focus</tspan><tspan fill="#241f31">: AppSec, DevSecOps, SOC</tspan></text>
+<text x="36" y="192" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Ships</tspan><tspan fill="#241f31">: authzmap, ciflakes, holecheck</tspan></text>
+<text x="36" y="214" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Hunts</tspan><tspan fill="#241f31">: bug bounty, hack.cert.pl</tspan></text>
+<text x="36" y="236" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Lab</tspan><tspan fill="#241f31">: AD, Linux, Splunk, ELK</tspan></text>
+<text x="36" y="258" font-size="15"><tspan fill="#56347c" font-weight="700" x="36.0">Langs</tspan><tspan fill="#241f31">: Python, TypeScript, Bash</tspan></text>
+<text x="560" y="104" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">status</tspan></text>
+<text x="560" y="126" font-size="15"><tspan fill="#5e5670" x="560.0">------</tspan></text>
+<text x="560" y="148" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">Open to</tspan><tspan fill="#241f31">: junior AppSec, DevSecOps, SOC</tspan></text>
+<text x="560" y="170" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">Based</tspan><tspan fill="#241f31">: Wroclaw, PL, remote ok</tspan></text>
+<text x="560" y="192" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">Latest</tspan><tspan fill="#241f31">: authzmap 0.4.1 on PyPI</tspan></text>
+<text x="560" y="214" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">New</tspan><tspan fill="#241f31">: ciflakes 0.1.0, npm + Marketplace</tspan></text>
+<text x="560" y="236" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">Wrote</tspan><tspan fill="#241f31">: flaky CI time in 50 repos</tspan></text>
+<text x="560" y="258" font-size="15"><tspan fill="#56347c" font-weight="700" x="560.0">Disclosure</tspan><tspan fill="#241f31">: 1 reported, 1 in progress</tspan></text>
+<rect x="36" y="272" width="26" height="16" fill="#5e5670"/>
+<rect x="62" y="272" width="26" height="16" fill="#c01c28"/>
+<rect x="88" y="272" width="26" height="16" fill="#26a269"/>
+<rect x="114" y="272" width="26" height="16" fill="#9c6e03"/>
+<rect x="140" y="272" width="26" height="16" fill="#56347c"/>
+<rect x="166" y="272" width="26" height="16" fill="#a970ff"/>
+<rect x="192" y="272" width="26" height="16" fill="#1a5fb4"/>
+<rect x="218" y="272" width="26" height="16" fill="#241f31"/>
+<text x="36" y="324" font-size="15.5"><tspan fill="#56347c" font-weight="700" x="36.0">sathew@amnesia</tspan><tspan fill="#241f31">:</tspan><tspan fill="#1a5fb4" font-weight="700">~</tspan><tspan fill="#241f31">$ </tspan><tspan fill="#241f31" x="209.0">whoami</tspan></text>
+<text x="36" y="347" font-size="15.5"><tspan fill="#241f31" x="36.0">I read other people's auth code until something does not add up.</tspan></text>
+<text x="36" y="380" font-size="15.5"><tspan fill="#56347c" font-weight="700" x="36.0">sathew@amnesia</tspan><tspan fill="#241f31">:</tspan><tspan fill="#1a5fb4" font-weight="700">~</tspan><tspan fill="#241f31">$ </tspan><tspan fill="#241f31" x="209.0">ls tools/</tspan></text>
+<text x="36" y="403" font-size="15.5"><tspan fill="#56347c" font-weight="700" x="36.0">authzmap</tspan><tspan fill="#56347c" font-weight="700" x="132.1">ciflakes</tspan><tspan fill="#56347c" font-weight="700" x="228.2">holecheck</tspan><tspan fill="#9c6e03" font-weight="700" x="333.9">findings</tspan></text>
+<text x="36" y="436" font-size="15.5"><tspan fill="#56347c" font-weight="700" x="36.0">sathew@amnesia</tspan><tspan fill="#241f31">:</tspan><tspan fill="#1a5fb4" font-weight="700">~</tspan><tspan fill="#241f31">$ </tspan><tspan fill="#241f31"></tspan></text>
+<rect x="209.0" y="422.5" width="9.3" height="17.5" fill="#241f31"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</svg>
