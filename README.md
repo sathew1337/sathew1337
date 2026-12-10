@@ -1,12 +1,12 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img alt="sathew: junior security engineer. AppSec, DevSecOps, SOC." src="assets/header-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=f6c4d1c5"><img alt="sathew: junior security engineer. AppSec, DevSecOps, SOC." src="assets/header-light.svg?v=6244cd77" width="100%"></picture>
 
 <p>
-<a href="https://github.com/sathew1337/authzmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/authzmap-dark.svg"><img alt="authzmap: every route in a Python web app with the authorization that guards it" src="assets/authzmap-light.svg" width="49%"></picture></a>
-<a href="https://github.com/sathew1337/ciflakes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ciflakes-dark.svg"><img alt="ciflakes: flaky GitHub Actions jobs and the CI time they cost" src="assets/ciflakes-light.svg" width="49%"></picture></a>
+<a href="https://github.com/sathew1337/authzmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/authzmap-dark.svg?v=497df4e7"><img alt="authzmap: every route in a Python web app with the authorization that guards it" src="assets/authzmap-light.svg?v=cf970a17" width="49%"></picture></a>
+<a href="https://github.com/sathew1337/ciflakes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ciflakes-dark.svg?v=68a016b6"><img alt="ciflakes: flaky GitHub Actions jobs and the CI time they cost" src="assets/ciflakes-light.svg?v=54dc8090" width="49%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/sathew1337/holecheck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/holecheck-dark.svg"><img alt="holecheck: links checked against the CERT Polska Warning List" src="assets/holecheck-light.svg" width="49%"></picture></a>
-<a href="https://github.com/sathew1337/sathew1337/tree/main/findings"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings-dark.svg"><img alt="findings: security research log" src="assets/findings-light.svg" width="49%"></picture></a>
+<a href="https://github.com/sathew1337/holecheck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/holecheck-dark.svg?v=fad64b05"><img alt="holecheck: links checked against the CERT Polska Warning List" src="assets/holecheck-light.svg?v=77cac8a5" width="49%"></picture></a>
+<a href="https://github.com/sathew1337/sathew1337/tree/main/findings"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings-dark.svg?v=f9b208f2"><img alt="findings: security research log" src="assets/findings-light.svg?v=3a00e782" width="49%"></picture></a>
 </p>
 
 ### What I look for
